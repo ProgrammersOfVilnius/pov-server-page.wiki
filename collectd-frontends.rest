@@ -1,0 +1,25 @@
+https://collectd.org/wiki/index.php/List_of_front-ends
+
+=======================	===============	===============================	========================
+Name			Type		Framework			Engine
+=======================	===============	===============================	========================
+Collectd Graph Panel	Web-based	PHP				RRDtool
+Collectd Graph Z	Web-based	PHP (based on CGP)		RRDtool
+Collectd-web		Web-based	CGI				RRDtool
+CollectGraph		Web-based	MoinMoin wiki			unknown
+Collection 3		Web-based	CGI				RRDtool
+Collection 4		Web-based	FastCGI				gRaphaël, RRDtool
+Collectd-carbon		Web-based	Django				Graphite/Carbon
+collectw		Web-based	FastCGI				gRaphaël
+EcoStats		Web-based	CGI				RRDtool
+Facette			Web-based	Go http package			HighCharts
+Heymon			Web-based	Ruby on Rails			RRDtool
+Jarmon			Web-based	jQuery, JS RRD, Flowplayer...	Flot
+kcollectd		Stand-alone	KDE				Qt
+Observium		Web-based	PHP				RRDtool
+PerfWatcher		Web-based	PHP				RRDtool
+Visage			Web-based	Ruby + Sinatra, MooTools	HighCharts (SVG)
+Vizir			Web-based	Ruby on Rails			Rickshaw/D3js
+Sick Muse		Web-based	Python, jQuery, Backbone.js	Flot
+RRDscout		Web-based	Python, Flask			RRDtool
+=======================	===============	===============================	========================
